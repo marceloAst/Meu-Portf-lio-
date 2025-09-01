@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Programação | UTFPR Campo Mourão</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .skill-bar {
+            height: 8px;
+            border-radius: 4px;
+        }
+        .section-divider {
+            width: 100px;
+            height: 3px;
+            background: #3b82f6;
+            margin: 15px auto 30px;
+        }
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 0;
+        }
+        .content-wrapper {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+    
+    <div class="content-wrapper">
+        <!-- Header/Navigation -->
+        <header class="gradient-bg text-white shadow-lg fixed w-full z-10">
+            <div class="container mx-auto px-6 py-4">
+                <div class="flex justify-between items-center">
+                    <div class="text-xl font-bold">Portfólio de Marcelo Ast de Souza Junior</div>
+                    <nav class="hidden md:block">
+                        <ul class="flex space-x-8">
+                            <li><a href="#home" class="hover:text-blue-200 transition">Início</a></li>
+                            <li><a href="#about" class="hover:text-blue-200 transition">Sobre</a></li>
+                            <li><a href="#skills" class="hover:text-blue-200 transition">Habilidades</a></li>
+                            <li><a href="#projects" class="hover:text-blue-200 transition">Projetos</a></li>
+                            <li><a href="#contact" class="hover:text-blue-200 transition">Contato</a></li>
+                        </ul>
+                    </nav>
+                    <button class="md:hidden focus:outline-none" id="menu-toggle">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+                <!-- Mobile Menu -->
+                <div class="md:hidden hidden mt-4" id="mobile-menu">
+                    <ul class="flex flex-col space-y-3">
+                        <li><a href="#home" class="block hover:text-blue-200 transition">Início</a></li>
+                        <li><a href="#about" class="block hover:text-blue-200 transition">Sobre</a></li>
+                        <li><a href="#skills" class="block hover:text-blue-200 transition">Habilidades</a></li>
+                        <li><a href="#projects" class="block hover:text-blue-200 transition">Projetos</a></li>
+                        <li><a href="#contact" class="block hover:text-blue-200 transition">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="home" class="gradient-bg text-white pt-32 pb-20">
+            <div class="container mx-auto px-6 text-center">
+                <div class="max-w-3xl mx-auto">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Desenvolvedor de Software</h1>
+                    <p class="text-xl md:text-2xl mb-8">Estudante de Tecnologia na UTFPR Campo Mourão com experiência em Python, JavaScript e Banco de Dados</p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="#contact" class="bg-white text-blue-800 px-6 py-3 rounded-lg font-medium hover:bg-blue-100 transition">Contate-me</a>
+                        <a href="#projects" class="border-2 border-white text-white px-6 py-3 rounded-lg font-medium hover:bg-white hover:text-blue-800 transition">Ver Projetos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Sobre Mim</h2>
+                <div class="section-divider"></div>
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                        <div class="w-64 h-64 rounded-full overflow-hidden border-4 border-blue-500 shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Profile" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 md:pl-12">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Desenvolvedor e Estudante de Tecnologia</h3>
+                        <p class="text-gray-600 mb-6">Sou um entusiasta da tecnologia e estudante na UTFPR Campus Campo Mourão, com foco em desenvolvimento de software e soluções tecnológicas inovadoras. Minha jornada na programação começou com conceitos básicos de informática e evoluiu para o uso de linguagens como Python e JavaScript, além de experiência prática com bancos de dados MySQL.</p>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="flex items-center">
+                                <i class="fas fa-user-graduate text-blue-500 mr-3 text-xl"></i>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Formação</h4>
+                                    <p class="text-gray-600">UTFPR Campo Mourão</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-envelope text-blue-500 mr-3 text-xl"></i>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Email</h4>
+                                    <p class="text-gray-600">seu.email@example.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-code text-blue-500 mr-3 text-xl"></i>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Experiência</h4>
+                                    <p class="text-gray-600">2+ anos</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-map-marker-alt text-blue-500 mr-3 text-xl"></i>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Localização</h4>
+                                    <p class="text-gray-600">Campo Mourão, PR</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Minhas Habilidades</h2>
+                <div class="section-divider"></div>
+                <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12">Desenvolvi competências em diversas tecnologias através de projetos acadêmicos e pessoais, sempre buscando aprimorar meu conhecimento.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Technical Skills -->
+                    <div class="bg-white p-8 rounded-lg shadow-md card-hover transition">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-6 flex items-center">
+                            <i class="fas fa-laptop-code text-blue-500 mr-3"></i>
+                            Habilidades Técnicas
+                        </h3>
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Python</span>
+                                    <span>30%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full skill-bar">
+                                    <div class="bg-blue-500 skill-bar rounded-full" style="width: 30%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">JavaScript</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full skill-bar">
+                                    <div class="bg-blue-500 skill-bar rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">MySQL</span>
+                                    <span>50%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full skill-bar">
+                                    <div class="bg-blue-500 skill-bar rounded-full" style="width: 50%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">HTML/CSS</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full skill-bar">
+                                    <div class="bg-blue-500 skill-bar rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Professional Skills -->
+                    <div class="bg-white p-8 rounded-lg shadow-md card-hover transition">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-6 flex items-center">
+                            <i class="fas fa-briefcase text-blue-500 mr-3"></i>
+                            Habilidades Profissionais
+                        </h3>
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Resolução de Problemas</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full skill-bar">
+                                    <div class="bg-blue-500 skill-bar rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Trabalho em Equipe</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full skill-bar">
+                                    <div class="bg-blue-500 skill-bar rounded-full" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Gestão de Tempo</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full skill-bar">
+                                    <div class="bg-blue-500 skill-bar rounded-full" style="width: 60%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Comunicação</span>
+                                    <span>100%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full skill-bar">
+                                    <div class="bg-blue-500 skill-bar rounded-full" style="width: 100%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Knowledge Areas -->
+                <div class="mt-12">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-6 text-center">Áreas de Experiência</h3>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <i class="fas fa-database text-blue-500 text-3xl mb-3"></i>
+                            <h4 class="font-medium">Banco de Dados MySQL</h4>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <i class="fas fa-server text-blue-500 text-3xl mb-3"></i>
+                            <h4 class="font-medium">Back-end/Noções Básicas</h4>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <i class="fas fa-code text-blue-500 text-3xl mb-3"></i>
+                            <h4 class="font-medium">Front-end CSS e HTML</h4>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <i class="fas fa-mobile-alt text-blue-500 text-3xl mb-3"></i>
+                            <h4 class="font-medium">Aplicativos/Teoria</h4>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <i class="fas fa-chart-line text-blue-500 text-3xl mb-3"></i>
+                            <h4 class="font-medium">Análise de Dados</h4>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm text-center">
+                            <i class="fas fa-network-wired text-blue-500 text-3xl mb-3"></i>
+                            <h4 class="font-medium">Redes</h4>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Meus Projetos</h2>
+                <div class="section-divider"></div>
+                <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12">Aqui estão alguns dos projetos que desenvolvi durante minha jornada acadêmica e pessoal.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200 card-hover transition">
+                        <div class="h-48 bg-blue-100 flex items-center justify-center">
+                            <i class="fas fa-project-diagram text-blue-500 text-6xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-800">Sistema de Gerenciamento</h3>
+                            <p class="text-gray-600 mb-4">Um sistema completo desenvolvido em Python com interface web usando Flask e banco de dados MySQL para gerenciamento de estoque.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Python</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Flask</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">MySQL</span>
+                            </div>
+                            <a href="https://comcam24-utfpr.onrender.com/graph.html" class="text-blue-500 font-medium hover:text-blue-700 transition">Ver Detalhes →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200 card-hover transition">
+                        <div class="h-48 bg-blue-100 flex items-center justify-center">
+                            <i class="fas fa-chart-pie text-blue-500 text-6xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-800">Análise de Dados</h3>
+                            <p class="text-gray-600 mb-4">Projeto de análise de dados utilizando Python com Pandas, NumPy e Matplotlib para processar e visualizar grandes conjuntos de dados.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Python</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Pandas</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Data Science</span>
+                            </div>
+                            <a href="#" class="text-blue-500 font-medium hover:text-blue-700 transition">Ver Detalhes →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200 card-hover transition">
+                        <div class="h-48 bg-blue-100 flex items-center justify-center">
+                            <i class="fas fa-globe text-blue-500 text-6xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-800">Website Interativo</h3>
+                            <p class="text-gray-600 mb-4">Website desenvolvido com HTML, CSS, JavaScript e integração com API REST para exibição dinâmica de conteúdo.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">HTML/CSS</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">API REST</span>
+                            </div>
+                            <a href="#" class="text-blue-500 font-medium hover:text-blue-700 transition">Ver Detalhes →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 4 -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200 card-hover transition">
+                        <div class="h-48 bg-blue-100 flex items-center justify-center">
+                            <i class="fas fa-mobile-alt text-blue-500 text-6xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-800">Aplicativo Mobile</h3>
+                            <p class="text-gray-600 mb-4">Aplicativo desenvolvido com React Native para gerenciamento de tarefas com sincronização em nuvem.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">React Native</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Firebase</span>
+                            </div>
+                            <a href="#" class="text-blue-500 font-medium hover:text-blue-700 transition">Ver Detalhes →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 5 -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200 card-hover transition">
+                        <div class="h-48 bg-blue-100 flex items-center justify-center">
+                            <i class="fas fa-gamepad text-blue-500 text-6xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-800">Jogo Educativo</h3>
+                            <p class="text-gray-600 mb-4">Jogo educativo desenvolvido em Python com Pygame para auxiliar no aprendizado de programação básica.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Python</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Pygame</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Educação</span>
+                            </div>
+                            <a href="#" class="text-blue-500 font-medium hover:text-blue-700 transition">Ver Detalhes →</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 6 -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg border border-gray-200 card-hover transition">
+                        <div class="h-48 bg-blue-100 flex items-center justify-center">
+                            <i class="fas fa-robot text-blue-500 text-6xl"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2 text-gray-800">Chatbot Inteligente</h3>
+                            <p class="text-gray-600 mb-4">Chatbot desenvolvido em Python com processamento de linguagem natural para atendimento automático.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Python</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">NLP</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">IA</span>
+                            </div>
+                            <a href="#" class="text-blue-500 font-medium hover:text-blue-700 transition">Ver Detalhes →</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-12">
+                    <a href="#" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition">Ver Todos os Projetos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Entre em Contato</h2>
+                <div class="section-divider"></div>
+                <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12">Estou disponível para oportunidades de trabalho, colaborações em projetos ou simplesmente para conversar sobre tecnologia.</p>
+                
+                <div class="flex flex-col md:flex-row gap-8">
+                    <!-- Contact Info -->
+                    <div class="md:w-1/3">
+                        <div class="bg-white p-8 rounded-lg shadow-md h-full">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-6">Informações de Contato</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <i class="fas fa-map-marker-alt text-blue-500 mt-1 mr-4"></i>
+                                    <div>
+                                        <h4 class="font-medium text-gray-800">Localização</h4>
+                                        <p class="text-gray-600">Campo Mourão, Paraná, Brasil</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-envelope text-blue-500 mt-1 mr-4"></i>
+                                    <div>
+                                        <h4 class="font-medium text-gray-800">Email</h4>
+                                        <p class="text-gray-600">marcelo.2007@alunos.utfpr.edu.br</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-phone-alt text-blue-500 mt-1 mr-4"></i>
+                                    <div>
+                                        <h4 class="font-medium text-gray-800">Telefone</h4>
+                                        <p class="text-gray-600">+55 (44) 9860-8189</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-university text-blue-500 mt-1 mr-4"></i>
+                                    <div>
+                                        <h4 class="font-medium text-gray-800">Instituição</h4>
+                                        <p class="text-gray-600">UTFPR - Campus Campo Mourão</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-8">
+                                <h4 class="font-medium text-gray-800 mb-4">Redes Sociais</h4>
+                                <div class="flex space-x-4">
+                                    <a href="https://github.com/marceloAst" class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center hover:bg-blue-200 transition">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://www.linkedin.com/in/marcelo-astsouza-12a5a7375" class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center hover:bg-blue-200 transition">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center hover:bg-blue-200 transition">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+
+        <!-- Footer -->
+        <footer class="gradient-bg text-white py-8">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="mb-4 md:mb-0">
+                        <h3 class="text-xl font-bold">Marcelo Ast de Souza Junior</h3>
+                        <p class="text-blue-200">UTFPR Campo Mourão</p>
+                    </div>
+                    <div>
+                        <img src="https://www.utfpr.edu.br/noticias/geral/campus-campo-mourao-comemora-30-anos-com-projetos-de-sustentabilidade-e-inovacao/@@images/image-768-f95e823b6c40cf641e4e7249aa53f644.png" alt="">
+                    </div>
+                    <div class="text-center md:text-right">
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-6 right-6 w-12 h-12 bg-blue-600 text-white rounded-full shadow-lg hidden items-center justify-center hover:bg-blue-700 transition">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Back to top button
+        const backToTopButton = document.getElementById('backToTop');
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Here you would typically send the form data to a server
+            // For this example, we'll just log it and show an alert
+            console.log({ name, email, subject, message });
+            alert('Mensagem enviada com sucesso! Entrarei em contato em breve.');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Initialize particles.js
+        particlesJS("particles-js", {
+            "particles": {
+                "number": {
+                    "value": 80,
+                    "density": {
+                        "enable": true,
+                        "value_area": 800
+                    }
+                },
+                "color": {
+                    "value": "#ffffff"
+                },
+                "shape": {
+                    "type": "circle",
+                    "stroke": {
+                        "width": 0,
+                        "color": "#000000"
+                    },
+                    "polygon": {
+                        "nb_sides": 5
+                    }
+                },
+                "opacity": {
+                    "value": 0.5,
+                    "random": false,
+                    "anim": {
+                        "enable": false,
+                        "speed": 1,
+                        "opacity_min": 0.1,
+                        "sync": false
+                    }
+                },
+                "size": {
+                    "value": 3,
+                    "random": true,
+                    "anim": {
+                        "enable": false,
+                        "speed": 40,
+                        "size_min": 0.1,
+                        "sync": false
+                    }
+                },
+                "line_linked": {
+                    "enable": true,
+                    "distance": 150,
+                    "color": "#ffffff",
+                    "opacity": 0.4,
+                    "width": 1
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 2,
+                    "direction": "none",
+                    "random": false,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false,
+                    "attract": {
+                        "enable": false,
+                        "rotateX": 600,
+                        "rotateY": 1200
+                    }
+                }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": {
+                        "enable": true,
+                        "mode": "grab"
+                    },
+                    "onclick": {
+                        "enable": true,
+                        "mode": "push"
+                    },
+                    "resize": true
+                },
+                "modes": {
+                    "grab": {
+                        "distance": 140,
+                        "line_linked": {
+                            "opacity": 1
+                        }
+                    },
+                    "bubble": {
+                        "distance": 400,
+                        "size": 40,
+                        "duration": 2,
+                        "opacity": 8,
+                        "speed": 3
+                    },
+                    "repulse": {
+                        "distance": 200,
+                        "duration": 0.4
+                    },
+                    "push": {
+                        "particles_nb": 4
+                    },
+                    "remove": {
+                        "particles_nb": 2
+                    }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+</body>
+</html>
